@@ -1,0 +1,11 @@
+
+## Los requerimientos son los siguientes:
+
+# phyton como lenguaje de programación
+# pytest  como framework de testing
+# Pytest-check
+# Git para control de versiones
+# Github como repositorio de código
+ 
+
+
